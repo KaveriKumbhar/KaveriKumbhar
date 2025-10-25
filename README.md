@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Kaveri Kumbhar</h1>
 <h3 align="center">A passionate MERN Stack Developer from India</h3>
 
-- 🔭 I’m currently working in **T.F.Strategy.pvt.ltd**
+- 🔭 I’m currently working in **T.F.Strategy.pvt.ltd Kolhapur**
 
 - 🌱 I’m currently learning **AWS**
 
